@@ -129,6 +129,10 @@ def update_post(id: int, post: PostPatch):
     index = find_index_post(id)
     if index is None:
         raise HTTPException(status_code=status.HTTP_404_NOT_FOUND, detail=f"Post with id {id} does not exist")
+@app.patch("/posts/{id1123}")
+def update_post(id: int, post: PostPatch):
+    index = find_index_post(id)
+    if index is None:
 
     existing_post = my_posts[index]
 
